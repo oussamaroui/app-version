@@ -1,7 +1,7 @@
 {
-    "latest_version": "1.0.73",
-    "update_url": "https://github.com/oussamaroui/app-version/releases/download/V1.0.73/WINS-V1.0.73.apk",
-    "changelog": "Optimisation des performances grâce à l’ajout d’utilisateurs.",
+    "latest_version": "1.0.74",
+    "update_url": "https://github.com/oussamaroui/app-version/releases/download/V1.0.74/WINS-V1.0.74.apk",
+    "changelog": "Blocage des mouvements par emplacement pour certains utilisateurs.",
     "targeted_tenants": [
         "fae37b84-2cda-4ac3-8ce6-5aeab21a3dd6"
     ],
